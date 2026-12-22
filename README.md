@@ -10,3 +10,5 @@ Cara penggunaan:
 9. Keluar dari mode kamera: Klik q keyboard
 10. Jeda program: Klik p keyboard
 11. Bantuan dilayar: Klik h keyboard
+
+Catatan: Pastikan sudah memiliki library opencv-python, mediapipe, pyautogui, pycaw, dan comtypes !!
